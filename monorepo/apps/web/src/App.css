@@ -1,0 +1,35 @@
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.counter-section {
+  padding: 20px 0;
+}
+
+.count-display {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #007bff;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+ul {
+  list-style-position: inside;
+  line-height: 1.8;
+}
